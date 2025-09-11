@@ -7,7 +7,7 @@
 Problem Statement: Decompose the development of a fitness tracking app that can track users' workouts, monitor their diet, and provide health insights.
 
 1. Define the Overall Goal:
-    - Create a fully functional fitness app for users to enhance workout experience
+    - Create a fully functional fitness app for users to monitor workouts, diets, and receive health insights
 
 2. Top-Down Approach
     - Step 1: Identify the Major Components & Determine main sections of app
