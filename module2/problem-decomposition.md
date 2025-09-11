@@ -22,9 +22,13 @@ Problem Statement: Decompose the development of a fitness tracking app that can 
         - Diet Monitor
             - Form entry for consumed food
             - Display page for all consumed food
+            - Provide database of common foods and nutritional information
+            - All users to add custom food items
+            - Allow users to search and view food and nutritional information
         - Health Insights
             - Display stats based on diet and workout data
             - Provides suggestions for workout / diet
+            - Provide health reports
 
 3. Modularization
     - Create separate modules for each component
