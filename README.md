@@ -21,3 +21,7 @@ In this section, you will find links to the assignments I have completed in the 
   - **Details**: Use deductive reasoning to establish the logical flow of the program.
   - **Link**: [Deductive Reasoning Pseudocode](module2/deductive-reasoning-pseudocode.md)
 
+- **Solving Problems Using Top-Down and Bottom-Up Strategies**
+  - **Assignment**: Analyze and decompose the development of a project management tool and an online health monitoring system using top-down and bottom-up strategies.
+  - **Details**: This involves selecting the appropriate approach based on problem requirements and breaking down the system into features and tasks.
+  - **Link**: [Top-Down and Bottom-Up Strategies](module2/top-down-bottom-up-strategies.md)
